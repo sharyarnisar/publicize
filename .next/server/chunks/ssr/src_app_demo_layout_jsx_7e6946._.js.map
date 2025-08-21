@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file://D%3A/niotech-nextjs/src/app/demo/layout.jsx"],"sourcesContent":["import React from 'react';\r\n\r\nexport default function DemoLayout({ children }) {\r\n    return (\r\n        <div style={{\r\n            position: 'fixed',\r\n            top: 0,\r\n            left: 0,\r\n            width: '100%',\r\n            height: '100%',\r\n            zIndex: 9999,\r\n            background: '#0a0a0a',\r\n            overflow: 'auto'\r\n        }}>\r\n            {children}\r\n        </div>\r\n    );\r\n} "],"names":[],"mappings":";;;;AAAA;;;AAEe,SAAS,WAAW,EAAE,QAAQ,EAAE;IAC3C,qBACI,8OAAC;QAAI,OAAO;YACR,UAAU;YACV,KAAK;YACL,MAAM;YACN,OAAO;YACP,QAAQ;YACR,QAAQ;YACR,YAAY;YACZ,UAAU;QACd;kBACK;;;;;;AAGb"}},
+    {"offset": {"line": 33, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

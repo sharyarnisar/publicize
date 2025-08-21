@@ -1,0 +1,22 @@
+<svg width="177" height="54" viewBox="0 0 177 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo Shape -->
+  <rect x="6" y="12" width="40" height="30" rx="4" fill="#5236FF" />
+  
+  <!-- "S" Letter -->
+  <path d="M16 24C16 22.3431 17.3431 21 19 21H24C25.6569 21 27 22.3431 27 24V24C27 25.6569 25.6569 27 24 27H19C17.3431 27 16 28.3431 16 30V30C16 31.6569 17.3431 33 19 33H24C25.6569 33 27 31.6569 27 30" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- "N" Letter -->
+  <path d="M31 21V33M31 21L37 33M37 21V33" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- "C" Letter -->
+  <path d="M46 24C46 22.3431 44.6569 21 43 21H41C39.3431 21 38 22.3431 38 24V30C38 31.6569 39.3431 33 41 33H43C44.6569 33 46 31.6569 46 30" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- "Technologies" text -->
+  <path d="M55 27H56.752M60.256 27H62.008M65.512 27H67.264M70.768 27H72.52M76.024 27H77.776M81.28 27H83.032M86.536 27H88.288M91.792 27H93.544M97.048 27H98.8M102.304 27H104.056M107.56 27H109.312M112.816 27H114.568M118.072 27H119.824" stroke="#333333" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Full Text -->
+  <text x="56" y="27" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#333333">TECHNOLOGIES</text>
+  
+  <!-- Tagline -->
+  <text x="56" y="38" font-family="Arial, sans-serif" font-size="8" fill="#666666">Innovative Software Solutions</text>
+</svg> 
